@@ -1,0 +1,9 @@
+era,comparison,model_a,model_b,mean_diff,ci_lo,ci_hi,p_a_gt_b
+2017-2019,RF_d5 vs GB_d3 (original comparison),RF_d5 (original),GB_d3 (original),0.19071604096759326,0.1658237158454369,0.21781739975551923,1.0
+2017-2019,RF_d3 vs GB_d3 (RF at GB depth),RF_d3 (depth-matched),GB_d3 (original),0.49826816419763875,0.45704919695251084,0.5433014285162625,1.0
+2017-2019,RF_d5 vs GB_d5 (GB at RF depth),RF_d5 (original),GB_d5 (depth-matched),0.3844034779806348,0.34393537238586974,0.42850284247376674,1.0
+2017-2019,RF_d3 vs GB_d5 (both at d3/d5 swapped),RF_d3 (depth-matched),GB_d5 (depth-matched),0.6919556012106802,0.6353810519123592,0.7558072646088463,1.0
+2020-2022,RF_d5 vs GB_d3 (original comparison),RF_d5 (original),GB_d3 (original),0.18738026753478587,0.1538352330299217,0.22381987502397319,1.0
+2020-2022,RF_d3 vs GB_d3 (RF at GB depth),RF_d3 (depth-matched),GB_d3 (original),0.48481012937223605,0.4325374537574346,0.5435348202729154,1.0
+2020-2022,RF_d5 vs GB_d5 (GB at RF depth),RF_d5 (original),GB_d5 (depth-matched),0.3857712540597876,0.33386091517619426,0.43819915088985895,1.0
+2020-2022,RF_d3 vs GB_d5 (both at d3/d5 swapped),RF_d3 (depth-matched),GB_d5 (depth-matched),0.6832011158972379,0.6115128992551022,0.7535784345461166,1.0

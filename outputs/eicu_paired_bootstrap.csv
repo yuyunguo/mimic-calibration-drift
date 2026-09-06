@@ -1,0 +1,7 @@
+analysis,comparison,mean_diff,ci_lo,ci_hi,p_a_gt_b
+within_eicu_2015,Random Forest - Gradient Boosting,0.1376119316478971,0.12640067920414969,0.1479970878271666,1.0
+within_eicu_2015,Random Forest - Logistic Regression,0.13237773535925992,0.08393747366938156,0.18214781921480322,1.0
+within_eicu_2015,Logistic Regression - Gradient Boosting,0.005234196288637163,-0.04385246625077906,0.050070832281214755,0.581
+mimic_to_eicu_transfer,Random Forest - Gradient Boosting,0.5348786186800396,0.5201127829983707,0.5500285064715389,1.0
+mimic_to_eicu_transfer,Random Forest - Logistic Regression,0.6094764645937468,0.5939009103045697,0.6265994846377287,1.0
+mimic_to_eicu_transfer,Logistic Regression - Gradient Boosting,-0.07459784591370734,-0.08161519090136235,-0.06751447839325643,0.0
