@@ -1,0 +1,5 @@
+featureset,estimand,era,top_factor,rank_order,spearman
+F2,A,2017 - 2019,tuning,tuning>era>leak>split,0.7333333333333333
+F2,D,2017 - 2019,tuning,tuning>leak>split>era,0.5333333333333333
+F2,A,2020 - 2022,tuning,tuning>era>leak>split,0.7333333333333333
+F2,D,2020 - 2022,tuning,tuning>leak>era>split,0.7999999999999999

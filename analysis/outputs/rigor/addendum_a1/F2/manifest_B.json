@@ -1,0 +1,15 @@
+{
+  "phase": "B",
+  "featureset": "F2",
+  "registration_commit": "fe21d80eae53d5f8573996b511896db5953b1860",
+  "code_commit": "585866ece9f56453ed2f8981a6ffb3b4e306de12",
+  "code_dirty": false,
+  "created": "2026-10-24T14:13:29.983504+00:00",
+  "n_fits": 25,
+  "n_boot_layer1": 1000,
+  "n_boot_layer2": 200,
+  "eicu_read": false,
+  "inputs": {
+    "layer1.pkl": "c2d0e86e5e8f6f85"
+  }
+}

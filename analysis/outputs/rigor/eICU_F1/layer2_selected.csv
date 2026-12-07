@@ -1,0 +1,76 @@
+repeat,fold,arch,params,rounds,cv_logloss
+0,0,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.28914897774634124
+0,0,LR,{'C': 0.1},,0.29112965099206684
+0,0,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 1.0}",83.0,0.2886149753840064
+0,1,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",,0.2886755077987237
+0,1,LR,{'C': 0.1},,0.29040860936996604
+0,1,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 0.8}",146.0,0.2881939242908081
+0,2,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.28914387345116616
+0,2,LR,{'C': 0.1},,0.29107899004007026
+0,2,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 0.8}",66.0,0.2889552430272278
+0,3,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.2889789780753828
+0,3,LR,{'C': 0.1},,0.29073252758727863
+0,3,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 0.8}",76.0,0.28854488970729125
+0,4,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.28874632396148353
+0,4,LR,{'C': 0.1},,0.2907192053790831
+0,4,GB,"{'learning_rate': 0.05, 'max_depth': 3, 'subsample': 0.8}",123.0,0.2882973554638901
+1,0,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.28925632111139127
+1,0,LR,{'C': 0.1},,0.2909873333759955
+1,0,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 0.8}",97.0,0.2889659504177247
+1,1,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.2887636659943708
+1,1,LR,{'C': 0.1},,0.29086227694700345
+1,1,GB,"{'learning_rate': 0.05, 'max_depth': 3, 'subsample': 0.8}",100.0,0.2884451141725973
+1,2,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.28848618740353243
+1,2,LR,{'C': 0.1},,0.2904740280916828
+1,2,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 1.0}",78.0,0.28828852816649336
+1,3,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.28885365425641146
+1,3,LR,{'C': 0.1},,0.29082331433854947
+1,3,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 1.0}",209.0,0.28859501531495496
+1,4,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",,0.28919950236888714
+1,4,LR,{'C': 0.1},,0.2908048758976937
+1,4,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 1.0}",94.0,0.2888236776132267
+2,0,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",,0.28930309215543515
+2,0,LR,{'C': 0.1},,0.29077519444208016
+2,0,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 0.8}",63.0,0.2889066724529485
+2,1,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.28880359875535194
+2,1,LR,{'C': 0.1},,0.29050922003464047
+2,1,GB,"{'learning_rate': 0.05, 'max_depth': 3, 'subsample': 0.8}",96.0,0.28843053925842504
+2,2,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.289030620037024
+2,2,LR,{'C': 0.1},,0.2909583441089654
+2,2,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 0.8}",145.0,0.28885283827688607
+2,3,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.2886746459057192
+2,3,LR,{'C': 0.1},,0.29074689448510105
+2,3,GB,"{'learning_rate': 0.05, 'max_depth': 3, 'subsample': 0.8}",110.0,0.2884859481608197
+2,4,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.28870132804187837
+2,4,LR,{'C': 0.1},,0.2909272413759787
+2,4,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 0.8}",97.0,0.28847900571351354
+3,0,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.28900289734203705
+3,0,LR,{'C': 0.1},,0.2908030587404972
+3,0,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 0.8}",147.0,0.2887083020496087
+3,1,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",,0.28916033508625777
+3,1,LR,{'C': 0.1},,0.2910034199585485
+3,1,GB,"{'learning_rate': 0.1, 'max_depth': 2, 'subsample': 0.8}",61.0,0.28884452255420956
+3,2,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.2888301034520238
+3,2,LR,{'C': 0.1},,0.29080040345337793
+3,2,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 1.0}",117.0,0.2888319864323892
+3,3,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.2888130742540279
+3,3,LR,{'C': 0.1},,0.2904647030532263
+3,3,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 1.0}",213.0,0.2884547306874663
+3,4,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.2889947887953485
+3,4,LR,{'C': 0.1},,0.29087397438117996
+3,4,GB,"{'learning_rate': 0.1, 'max_depth': 3, 'subsample': 0.8}",41.0,0.28863371938585797
+4,0,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.28852718895166185
+4,0,LR,{'C': 0.1},,0.29047761683336976
+4,0,GB,"{'learning_rate': 0.05, 'max_depth': 3, 'subsample': 0.8}",99.0,0.2881631843290562
+4,1,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.2893121171582504
+4,1,LR,{'C': 0.1},,0.2913766078870563
+4,1,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 0.8}",161.0,0.2890626471072936
+4,2,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 20, 'max_features': 1.0}",,0.2882040466932943
+4,2,LR,{'C': 0.1},,0.2903733703039868
+4,2,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 0.8}",136.0,0.2880997274883385
+4,3,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",,0.28938068114769777
+4,3,LR,{'C': 0.1},,0.2907118772875243
+4,3,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 0.8}",126.0,0.2888031949151632
+4,4,RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 1.0}",,0.2889902959299056
+4,4,LR,{'C': 0.1},,0.29089767118924903
+4,4,GB,"{'learning_rate': 0.05, 'max_depth': 2, 'subsample': 1.0}",181.0,0.2887516021880426

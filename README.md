@@ -1,27 +1,64 @@
 # mimic-calibration-drift
 
-Analysis code for:
+Analysis code, analysis plan, and result tables for:
 
-> Yu Y., Collaco B.G., Srinivasagam P., Malena C.R., Wood N.G., Forte A.J.
-> **Model Architecture Substantially Moderates Calibration Robustness Under
-> Temporal Shift in ICU Mortality Prediction.** *Bioengineering* (MDPI),
-> submitted.
+> Yu Y., Collaco B.G., Malena C.R., Prabha S., Wood N.G., Forte A.J.
+> **Model Architecture and Calibration Drift in ICU Mortality Prediction:
+> Roles of Training Variability and Model Capacity.** *Bioengineering*
+> (MDPI), submitted.
 
-This repository contains the scripts used to build the cohort, train the
-models, and produce every table and figure in the manuscript. It does
-**not** contain any patient data — MIMIC-IV and eICU are credentialed,
-de-identified datasets distributed by PhysioNet under a data use agreement,
-and redistributing derived data outside that agreement is not permitted.
+This repository contains the code used to build the cohorts, train the
+models, and produce every table and figure in the manuscript and its
+Supplementary Materials. It does **not** contain any patient data or
+patient-level predictions: MIMIC-IV and eICU are credentialed, de-identified
+datasets distributed by PhysioNet under a data use agreement, and
+redistributing derived data outside that agreement is not permitted.
+
+## Repository layout
+
+| Path | Content |
+|---|---|
+| `analysis/src/rigor/` | Library: cohort construction, nested cross-validation, paired bootstrap, calibration metrics, equivalence bounds, influence and sensitivity analyses, claims ledger, run manifests |
+| `analysis/scripts/rigor/` | Run scripts (one per analysis block) and the manuscript and supplement figure scripts |
+| `analysis/tests/rigor/` | Test suite (`cd analysis && pytest tests/rigor`) |
+| `analysis/outputs/rigor/` | Aggregate result tables, claims ledger, and run manifests (code commit and input hashes) as CSV and JSON. Stored model objects and predictions are omitted. |
+| `Bioengineering/plan/` | The analysis plan and the dated addenda, in the form committed before the corresponding analyses were run |
+| `scripts/`, `outputs/` | Scripts and tables from the earlier single-split analysis. They are retained for completeness and are not the basis of the reported results. |
+
+The `rigor` code resolves paths relative to this layout (`analysis/` and
+`Bioengineering/plan/`), so the directory structure should be kept intact.
+
+## Reproducing the analysis
+
+1. Load MIMIC-IV v3.1 and eICU-CRD v2.0 into PostgreSQL (see *Requirements*
+   and *Setup* below), then `cp analysis/.env.example analysis/.env` and fill
+   in the connection settings.
+2. `cd analysis && uv sync`.
+3. Run the scripts in `analysis/scripts/rigor/` (`run_mimic.py`,
+   `run_eicu.py`, `run_secondary.py`, `run_sensitivities.py`,
+   `run_factorial.py`, `run_addendum_a1.py`, `run_review_r1.py`, and the
+   others) following the analysis plan. The stricter-regularization refit
+   registered in addendum A2 (Section 13 of the plan) is
+   `run_sensitivities.py --only S15 --featuresets F2`; `run_review_r1.py`
+   then produces the other A2 analyses (cohort characteristics and
+   missingness by era, threshold diagnostics, risk-decile differences, the
+   fit-exclusion sensitivity) and the S15 contrasts. Each run writes a
+   manifest with the code commit and input hashes.
+4. Regenerate the figures with `manuscript_figures.py`,
+   `review_figures.py`, and `supplement_figures.py`.
+
+The tables in `analysis/outputs/rigor/` allow every reported number to be
+checked without database access.
 
 ## Requirements
 
-- Python 3.10+, with `psycopg2`, `pandas`, `numpy`, `scikit-learn`,
-  `matplotlib`, `joblib` (see each script's imports; a `requirements.txt`
-  is intentionally not pinned here — install what a script's traceback asks
-  for).
+- Python 3.10+. For the `rigor` pipeline, `cd analysis && uv sync` installs
+  the pinned environment from `analysis/uv.lock`. The earlier scripts in
+  `scripts/` use `psycopg2`, `pandas`, `numpy`, `scikit-learn`,
+  `matplotlib`, and `joblib`.
 - A local PostgreSQL instance loaded with:
-  - **MIMIC-IV v2.2** — obtain from
-    [physionet.org/content/mimiciv/2.2](https://physionet.org/content/mimiciv/2.2/)
+  - **MIMIC-IV v3.1** — obtain from
+    [physionet.org/content/mimiciv/3.1](https://physionet.org/content/mimiciv/3.1/)
     after completing the required training and data use agreement.
   - **eICU Collaborative Research Database v2.0** — obtain from
     [physionet.org/content/eicu-crd/2.0](https://physionet.org/content/eicu-crd/2.0/)
@@ -39,7 +76,7 @@ export $(grep -v '^#' .env | xargs)
 python scripts/load_eicu_db.py
 ```
 
-## What each script does
+## What each earlier-analysis script does
 
 | Script | Produces |
 |---|---|

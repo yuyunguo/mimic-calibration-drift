@@ -1,0 +1,4 @@
+arch,n_estimators,max_depth,min_samples_leaf,max_features,rounds,cv_logloss,C,learning_rate,subsample
+RF,100,5,100,sqrt,,0.3247587195551815,,,
+LR,,,,,,0.3195687805236524,1.0,,
+GB,,3,,,100.0,,,0.1,1.0

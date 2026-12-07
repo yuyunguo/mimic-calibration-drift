@@ -1,0 +1,5 @@
+featureset,estimand,era,top_factor,rank_order,spearman
+F1,A,2017 - 2019,tuning,tuning>leak>split>era,0.3333333333333333
+F1,D,2017 - 2019,split,split>leak>tuning>era,0.3333333333333333
+F1,A,2020 - 2022,tuning,tuning>leak>split>era,0.3333333333333333
+F1,D,2020 - 2022,leak,leak>split>era>tuning,0.06666666666666672

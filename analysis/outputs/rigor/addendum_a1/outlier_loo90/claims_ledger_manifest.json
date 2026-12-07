@@ -1,0 +1,89 @@
+{
+  "code_commit": "c51c370f6089f4363308ea3cba3456f029323531",
+  "code_dirty": false,
+  "inputs": {
+    "MIMIC_F1/influence_cells.csv": "523969c021b4eb8a",
+    "MIMIC_F1/fit_contrasts.csv": "caffc2eb6dff8e79",
+    "MIMIC_F2/influence_cells.csv": "2ee42fb9a5b5d914",
+    "MIMIC_F2/fit_contrasts.csv": "b7fc3528b69e6df7",
+    "eICU_F1/influence_cells.csv": "b2ae439ed9986563",
+    "eICU_F1/fit_contrasts.csv": "6e287c5a72a07e13",
+    "eICU_F2/influence_cells.csv": "38efeb9d282a2eac",
+    "eICU_F2/fit_contrasts.csv": "68503c07c0ee0b8c"
+  },
+  "n_claims": 78,
+  "wording_counts": [
+    {
+      "claim": "citl_equivalence_headline",
+      "scope": "all_featuresets",
+      "wording": "bounded_only",
+      "n": 5
+    },
+    {
+      "claim": "citl_equivalence_headline",
+      "scope": "all_featuresets",
+      "wording": "robust",
+      "n": 7
+    },
+    {
+      "claim": "citl_equivalence_headline",
+      "scope": "per_featureset",
+      "wording": "bounded_only",
+      "n": 5
+    },
+    {
+      "claim": "citl_equivalence_headline",
+      "scope": "per_featureset",
+      "wording": "robust",
+      "n": 19
+    },
+    {
+      "claim": "citl_equivalence_sensitivity",
+      "scope": "all_featuresets",
+      "wording": "in_expectation",
+      "n": 2
+    },
+    {
+      "claim": "citl_equivalence_sensitivity",
+      "scope": "all_featuresets",
+      "wording": "robust",
+      "n": 10
+    },
+    {
+      "claim": "citl_equivalence_sensitivity",
+      "scope": "per_featureset",
+      "wording": "in_expectation",
+      "n": 2
+    },
+    {
+      "claim": "citl_equivalence_sensitivity",
+      "scope": "per_featureset",
+      "wording": "robust",
+      "n": 22
+    },
+    {
+      "claim": "v1_gap_excluded",
+      "scope": "all_featuresets",
+      "wording": "in_expectation",
+      "n": 1
+    },
+    {
+      "claim": "v1_gap_excluded",
+      "scope": "all_featuresets",
+      "wording": "robust",
+      "n": 1
+    },
+    {
+      "claim": "v1_gap_excluded",
+      "scope": "per_featureset",
+      "wording": "in_expectation",
+      "n": 1
+    },
+    {
+      "claim": "v1_gap_excluded",
+      "scope": "per_featureset",
+      "wording": "robust",
+      "n": 3
+    }
+  ]
+}

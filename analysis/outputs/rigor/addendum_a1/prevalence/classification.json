@@ -1,0 +1,10 @@
+{
+  "S11/F1/2017 - 2019": "beyond_prevalence",
+  "S11/F1/2020 - 2022": "consistent_with_prevalence",
+  "S11/F2/2017 - 2019": "consistent_with_prevalence",
+  "S11/F2/2020 - 2022": "beyond_prevalence",
+  "primary/F1/2017 - 2019": "beyond_prevalence",
+  "primary/F1/2020 - 2022": "consistent_with_prevalence",
+  "primary/F2/2017 - 2019": "consistent_with_prevalence",
+  "primary/F2/2020 - 2022": "beyond_prevalence"
+}

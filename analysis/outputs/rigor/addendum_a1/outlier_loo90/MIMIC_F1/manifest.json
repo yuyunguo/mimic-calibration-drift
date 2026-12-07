@@ -1,0 +1,43 @@
+{
+  "addendum": "A1.2",
+  "database": "MIMIC",
+  "featureset": "F1",
+  "registration_commit": "fe21d80eae53d5f8573996b511896db5953b1860",
+  "code_commit": "c51c370f6089f4363308ea3cba3456f029323531",
+  "code_dirty": false,
+  "created": "2026-10-25T01:54:32.034017+00:00",
+  "n_fits": 25,
+  "n_boot": 200,
+  "n_cells": 24,
+  "n_flagged_pairs": 2,
+  "distinct_flagged_fits": [
+    "r0k1"
+  ],
+  "inputs": {
+    "fit_r0_k0.pkl": "67f3cc118ae1c016",
+    "fit_r0_k1.pkl": "837ce41fe6f14b46",
+    "fit_r0_k2.pkl": "19b8fd26cd46beba",
+    "fit_r0_k3.pkl": "15d66dd8c056f544",
+    "fit_r0_k4.pkl": "9bfae079748419c5",
+    "fit_r1_k0.pkl": "f34f8ddbd17870e9",
+    "fit_r1_k1.pkl": "aea524c481281746",
+    "fit_r1_k2.pkl": "83fd39ec27b9d419",
+    "fit_r1_k3.pkl": "bc7328db19852e35",
+    "fit_r1_k4.pkl": "4f841bbc30081065",
+    "fit_r2_k0.pkl": "3d9eb03b2389ff0c",
+    "fit_r2_k1.pkl": "9bb6b8be2c548987",
+    "fit_r2_k2.pkl": "c138f2cd61a23568",
+    "fit_r2_k3.pkl": "f47022a4458c3280",
+    "fit_r2_k4.pkl": "9c52b5fe8fb63345",
+    "fit_r3_k0.pkl": "73aa86d20342e3ff",
+    "fit_r3_k1.pkl": "8032c3af4fe190d3",
+    "fit_r3_k2.pkl": "9372af640803af98",
+    "fit_r3_k3.pkl": "c3d44106cc75d90b",
+    "fit_r3_k4.pkl": "194fb46cfe796513",
+    "fit_r4_k0.pkl": "23be524d2676f371",
+    "fit_r4_k1.pkl": "c4ecc325de9ce068",
+    "fit_r4_k2.pkl": "769b47962c285cb7",
+    "fit_r4_k3.pkl": "3cc67902f2b8b487",
+    "fit_r4_k4.pkl": "ae2c784db8498db2"
+  }
+}

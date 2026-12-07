@@ -1,0 +1,40 @@
+{
+  "addendum": "A1.2",
+  "registration_commit": "fe21d80eae53d5f8573996b511896db5953b1860",
+  "code_commit": "585866ece9f56453ed2f8981a6ffb3b4e306de12",
+  "code_dirty": false,
+  "rerun_max_abs_diff": {
+    "RF": 2.220446049250313e-16,
+    "LR": 0.0,
+    "GB": 0.0
+  },
+  "pinned_configs": {
+    "RF": [
+      {
+        "n_estimators": 500,
+        "max_depth": 10,
+        "min_samples_leaf": 20,
+        "max_features": 1.0
+      }
+    ],
+    "LR": [
+      {
+        "C": 100.0
+      }
+    ],
+    "GB": [
+      {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "subsample": 0.8,
+        "n_estimators": 76
+      }
+    ]
+  },
+  "changed_cells": {
+    "S13_0": 0,
+    "S13a": 4,
+    "S13b": 6,
+    "S13c": 7
+  }
+}

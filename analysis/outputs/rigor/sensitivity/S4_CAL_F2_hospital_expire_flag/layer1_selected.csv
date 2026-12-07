@@ -1,0 +1,4 @@
+arch,params,rounds,cv_logloss
+RF,"{'n_estimators': 100, 'max_depth': 5, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",,0.2821085650423639
+LR,{'C': 1.0},,0.26909691090281784
+GB,"{'learning_rate': 0.1, 'max_depth': 3, 'subsample': 1.0}",100.0,

@@ -1,0 +1,11 @@
+{
+  "code_commit": "c51c370f6089f4363308ea3cba3456f029323531",
+  "code_dirty": false,
+  "inputs": {
+    "F1/layer2_fit_metrics.csv": "3196c5788255493c",
+    "F1/layer1_metrics.csv": "39a310ba7c5f13b0",
+    "F2/layer2_fit_metrics.csv": "31cc26a8ea497b5b",
+    "F2/layer1_metrics.csv": "9fa787058db96fa1"
+  },
+  "note": "Standard deviations are over the 25 nested fits. For the fixed era and internal-test sets they reflect fit-to-fit variation only, not test-sample (sampling) uncertainty. Training slope and CITL are in-sample and not reported."
+}

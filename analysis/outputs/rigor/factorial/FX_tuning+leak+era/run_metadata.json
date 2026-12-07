@@ -1,0 +1,326 @@
+{
+  "written": "2026-10-23T11:44:58-04:00",
+  "task": "FX_tuning+leak+era_AYG_F1_hospital_expire_flag",
+  "predictors": [
+    "age",
+    "gender_male",
+    "is_emergency",
+    "n_prior_adm",
+    "charlson_prior",
+    "n_diagnoses_all"
+  ],
+  "outcome": "hospital_expire_flag",
+  "n_dev": 16348,
+  "n_eras": {
+    "2008 - 2010": 27195,
+    "2011 - 2013": 17673,
+    "2017 - 2019": 14434,
+    "2020 - 2022": 9592
+  },
+  "data_hash": "d19edb7508bad580",
+  "git_commit": "f19cf764533a6948ef7057d4a37f801ee9b8180d",
+  "git_dirty_rigor": false,
+  "preregistration_commit": "367af63",
+  "uv_lock_sha256": "0c0f2230fb184b6c",
+  "versions": {
+    "python": "3.11.11",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "statsmodels": "0.14.6",
+    "xgboost": "3.2.0"
+  },
+  "splits": {
+    "n_folds_layer1": 20,
+    "n_train_folds": 14,
+    "n_val_folds": 3,
+    "n_test_folds": 3,
+    "outer_folds": 5,
+    "outer_repeats": 5,
+    "inner_folds": 3,
+    "seed": 42,
+    "algo_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "bootstrap": {
+    "per_fit": 200,
+    "layer1": 1000,
+    "alpha": 0.05,
+    "seed": 20261020
+  },
+  "features": {
+    "lookback_days": 365,
+    "f1": [
+      "age",
+      "gender_male",
+      "is_emergency",
+      "n_prior_adm",
+      "charlson_prior"
+    ],
+    "f2_extra": [
+      "hr_first",
+      "sbp_first",
+      "rr_first",
+      "spo2_first",
+      "creatinine_first",
+      "wbc_first",
+      "sofa_day1"
+    ],
+    "count_cols": [
+      "n_prior_adm",
+      "charlson_prior",
+      "n_dx_60",
+      "n_dx_1440"
+    ]
+  },
+  "clip_ranges": {
+    "hr_first": [
+      20.0,
+      300.0
+    ],
+    "sbp_first": [
+      40.0,
+      280.0
+    ],
+    "rr_first": [
+      4.0,
+      60.0
+    ],
+    "spo2_first": [
+      50.0,
+      100.0
+    ],
+    "creatinine_first": [
+      0.1,
+      20.0
+    ],
+    "wbc_first": [
+      0.1,
+      100.0
+    ]
+  },
+  "grids": {
+    "RF": [
+      {
+        "n_estimators": "500",
+        "max_depth": "5",
+        "min_samples_leaf": "20",
+        "max_features": "sqrt"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "5",
+        "min_samples_leaf": "20",
+        "max_features": "1.0"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "5",
+        "min_samples_leaf": "100",
+        "max_features": "sqrt"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "5",
+        "min_samples_leaf": "100",
+        "max_features": "1.0"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "10",
+        "min_samples_leaf": "20",
+        "max_features": "sqrt"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "10",
+        "min_samples_leaf": "20",
+        "max_features": "1.0"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "10",
+        "min_samples_leaf": "100",
+        "max_features": "sqrt"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "10",
+        "min_samples_leaf": "100",
+        "max_features": "1.0"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "None",
+        "min_samples_leaf": "20",
+        "max_features": "sqrt"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "None",
+        "min_samples_leaf": "20",
+        "max_features": "1.0"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "None",
+        "min_samples_leaf": "100",
+        "max_features": "sqrt"
+      },
+      {
+        "n_estimators": "500",
+        "max_depth": "None",
+        "min_samples_leaf": "100",
+        "max_features": "1.0"
+      }
+    ],
+    "GB": [
+      {
+        "learning_rate": "0.05",
+        "max_depth": "2",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "2",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "3",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "3",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "5",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "5",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "2",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "2",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "3",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "3",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "5",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "5",
+        "subsample": "1.0"
+      }
+    ],
+    "LR": [
+      {
+        "C": "0.01"
+      },
+      {
+        "C": "0.1"
+      },
+      {
+        "C": "1.0"
+      },
+      {
+        "C": "10.0"
+      },
+      {
+        "C": "100.0"
+      }
+    ],
+    "XGB": [
+      {
+        "learning_rate": "0.05",
+        "max_depth": "2",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "2",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "3",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "3",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "5",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.05",
+        "max_depth": "5",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "2",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "2",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "3",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "3",
+        "subsample": "1.0"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "5",
+        "subsample": "0.8"
+      },
+      {
+        "learning_rate": "0.1",
+        "max_depth": "5",
+        "subsample": "1.0"
+      }
+    ]
+  },
+  "gb_max_rounds": 1000
+}
