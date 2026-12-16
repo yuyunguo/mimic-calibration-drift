@@ -42,10 +42,17 @@ The `rigor` code resolves paths relative to this layout (`analysis/` and
    `run_sensitivities.py --only S15 --featuresets F2`; `run_review_r1.py`
    then produces the other A2 analyses (cohort characteristics and
    missingness by era, threshold diagnostics, risk-decile differences, the
-   fit-exclusion sensitivity) and the S15 contrasts. Each run writes a
-   manifest with the code commit and input hashes.
+   fit-exclusion sensitivity) and the S15 contrasts. The dynamics-constrained
+   retraining registered in addenda A3 and A3.1 is `run_review_r2.py`
+   (MIMIC-IV and eICU, both feature sets); the descriptive analyses of
+   addenda A3.2, A3.2a and A3.2b (capacity curves, prediction distribution,
+   change under shift) and the net benefit recorded in Section 13 are
+   `run_review_r2b.py`. Each run checks that its addendum is committed and
+   the code is clean, and writes a manifest with the code commit and input
+   hashes.
 4. Regenerate the figures with `manuscript_figures.py`,
-   `review_figures.py`, and `supplement_figures.py`.
+   `review_figures.py`, `supplement_figures.py`, and `review_r2_figures.py`;
+   `review_r2_supp.py` writes Supplementary Tables S8–S12 and Figure S4.
 
 The tables in `analysis/outputs/rigor/` allow every reported number to be
 checked without database access.

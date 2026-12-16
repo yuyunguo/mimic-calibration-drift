@@ -1,0 +1,13 @@
+item,kind,primary,a3,changed
+A:RF-GB 2017 - 2019,Holm support,+0.038 (p_holm=1.000),+0.583 (p_holm=0.002),True
+D:RF-GB 2017 - 2019,Holm support,-0.019 (p_holm=1.000),+0.082 (p_holm=0.434),False
+A:RF-GB 2020 - 2022,Holm support,+0.001 (p_holm=1.000),+0.654 (p_holm=0.002),True
+D:RF-GB 2020 - 2022,Holm support,-0.056 (p_holm=1.000),+0.153 (p_holm=0.326),False
+A:RF-LR 2017 - 2019,Holm support,+0.049 (p_holm=1.000),+0.628 (p_holm=0.002),True
+D:RF-LR 2017 - 2019,Holm support,+0.003 (p_holm=1.000),+0.207 (p_holm=0.298),False
+A:RF-LR 2020 - 2022,Holm support,-0.015 (p_holm=1.000),+0.676 (p_holm=0.002),True
+D:RF-LR 2020 - 2022,Holm support,-0.060 (p_holm=1.000),+0.255 (p_holm=0.189),False
+A:RF-GB 2017 - 2019 T1,0.19 exclusion,"[-0.052, +0.342]","[+0.447, +0.714]",False
+A:RF-GB 2017 - 2019 T2A,0.19 exclusion,"[-0.006, +0.087]","[+0.503, +0.667]",True
+A:RF-GB 2020 - 2022 T1,0.19 exclusion,"[-0.101, +0.315]","[+0.524, +0.785]",False
+A:RF-GB 2020 - 2022 T2A,0.19 exclusion,"[-0.048, +0.051]","[+0.571, +0.737]",True

@@ -53,12 +53,13 @@ def _prepared(task: Task, split: DevSplit, arch: str, params: dict[str, Any]) ->
 
 
 def gb_stage_curves(task: Task, split: DevSplit, tuned: Tuned, step: int = 5,
-                    threshold: Optional[float] = None) -> pd.DataFrame:
+                    threshold: Optional[float] = None,
+                    max_rounds: int = GB_MAX_ROUNDS) -> pd.DataFrame:
     """Per-round metrics for sklearn GB on train and validation (selected round included)."""
-    params = {**tuned.params, "n_estimators": GB_MAX_ROUNDS}
+    params = {**tuned.params, "n_estimators": max_rounds}
     model, Xtr, ytr, Xva, yva = _prepared(task, split, "GB", params)
     clf = model.named_steps["clf"].fit(Xtr, ytr)
-    keep = set(range(1, GB_MAX_ROUNDS + 1, step)) | {tuned.rounds or 1}
+    keep = set(range(1, max_rounds + 1, step)) | {tuned.rounds or 1}
     rows = []
     for name, X, y in (("train", Xtr, ytr), ("val", Xva, yva)):
         for m, p in enumerate(clf.staged_predict_proba(X), start=1):

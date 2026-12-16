@@ -8,6 +8,7 @@ from typing import Any, Callable, Optional, Sequence
 import pandas as pd
 
 from .config import ARCHS, EXTENSION_ARCHS, V1_PARAMS, model_grids
+from .stable import a3_grids
 from .task import Task, build_task
 
 
@@ -90,6 +91,8 @@ SPECS: dict[str, Spec] = {s.sid: s for s in [
       for d in (3, 5, 7, None)],
     Spec("S15", "Regularized F2 tree ensembles: stricter RF grid, one-SE early stopping for GB",
          featuresets=("F2",), grids=_regularized_trees),
+    Spec("A3", "Dynamics-constrained retraining of all architectures (Addendum A3)",
+         grids=a3_grids),
     Spec("S10", "30-day mortality outcome", outcome="mortality_30d"),
     Spec("S11", "2020-22 excluding admissions coded U07.1", exclude_covid_era="2020 - 2022"),
     Spec("S12", "EST eras: estimated calendar year", design="EST"),

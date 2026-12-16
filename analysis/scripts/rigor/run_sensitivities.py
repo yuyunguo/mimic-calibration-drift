@@ -6,8 +6,8 @@ import argparse
 import logging
 
 from rigor.cohort_mimic import build_mimic_frame
-from rigor.config import OUTPUT_ROOT
-from rigor.governance import assert_code_clean
+from rigor.config import OUTPUT_ROOT, PLAN_PATH
+from rigor.governance import assert_addendum_registered, assert_code_clean
 from rigor.runner import run_task
 from rigor.sensitivity import SPECS, build_spec_task, select_featuresets
 
@@ -25,6 +25,8 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
     assert_code_clean()
     wanted = [s for s in args.only.split(",") if s] or list(SPECS)
+    if "A3" in wanted:
+        assert_addendum_registered(PLAN_PATH, "A3")
     frames: dict[int, object] = {}
     for sid in wanted:
         spec = SPECS[sid]

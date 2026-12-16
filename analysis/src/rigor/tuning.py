@@ -16,6 +16,7 @@ import pandas as pd
 from .config import model_grids
 from .metrics import EPS
 from .pipelines import make_estimator
+from .stable import is_stable_grid, tune_stable
 
 logger = logging.getLogger(__name__)
 
@@ -133,6 +134,8 @@ def tune(
     is the Layer-1 fixed-validation tuning; with several it is the Layer-2 inner CV.
     """
     grid = grid if grid is not None else model_grids()[arch]
+    if is_stable_grid(grid):  # Addendum A3: dynamics-constrained selection
+        return tune_stable(arch, X, y, folds, cols, seed, grid)
     if len(grid) == 1 and "n_estimators" in grid[0] and arch in FIXED_ROUNDS_ARCHS:
         # A single fully specified configuration (e.g. the v1 a-priori settings, S4): no search.
         fixed = {k: v for k, v in grid[0].items() if k != "n_estimators"}

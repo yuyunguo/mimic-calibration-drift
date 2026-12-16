@@ -1,0 +1,11 @@
+arch,config,n_fits,rounds_mean,rounds_min,rounds_max
+GB,"{'learning_rate': 0.02, 'max_depth': 2, 'subsample': 0.5, 'min_samples_leaf': 300}",12,436.4166666666667,294.0,642.0
+GB,"{'learning_rate': 0.01, 'max_depth': 2, 'subsample': 0.5, 'min_samples_leaf': 300}",5,826.0,584.0,981.0
+GB,"{'learning_rate': 0.02, 'max_depth': 3, 'subsample': 0.5, 'min_samples_leaf': 300}",3,299.3333333333333,275.0,338.0
+GB,"{'learning_rate': 0.01, 'max_depth': 2, 'subsample': 0.8, 'min_samples_leaf': 300}",2,667.0,519.0,815.0
+GB,"{'learning_rate': 0.01, 'max_depth': 3, 'subsample': 0.5, 'min_samples_leaf': 300}",2,714.5,623.0,806.0
+GB,"{'learning_rate': 0.02, 'max_depth': 2, 'subsample': 0.8, 'min_samples_leaf': 300}",1,299.0,299.0,299.0
+LR,{'C': 0.1},23,,,
+LR,{'C': 0.01},2,,,
+RF,"{'n_estimators': 500, 'max_depth': 6, 'min_samples_leaf': 200, 'max_features': 0.5, 'max_samples': 0.5}",17,,,
+RF,"{'n_estimators': 500, 'max_depth': 5, 'min_samples_leaf': 200, 'max_features': 0.5, 'max_samples': 0.5}",8,,,
